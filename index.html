@@ -143,8 +143,41 @@
       </div>
     </section>
 
+    <!-- PEOPLE — populated at reveal time; becomes the dominant section -->
+    <section class="people-strip people-strip--focus" id="people" aria-labelledby="people-title" hidden>
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> People in focus</p>
+            <h2 class="section-title" id="people-title">The people<br /><em>in the pictures.</em></h2>
+          </div>
+          <p class="people-strip__note">Names and short biographies researched from public sources.
+            Inclusion here is illustrative and does not imply endorsement.</p>
+        </div>
+        <div class="people-grid" id="people-grid"><!-- populated during the demo --></div>
+      </div>
+    </section>
+
+    <!-- CONDENSED RTD CONTEXT — visible in people-focus mode -->
+    <section class="about-rtd" id="about-rtd" aria-labelledby="about-rtd-title">
+      <div class="shell about-rtd__inner">
+        <div class="about-rtd__copy">
+          <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> The institution behind them</p>
+          <h2 class="section-title section-title--sm" id="about-rtd-title">DG RTD,<br /><em>in one breath.</em></h2>
+          <p>The Directorate-General for Research and Innovation shapes the EU's research policy,
+            runs Horizon Europe and the EU Missions, and connects the people, labs and cities
+            turning knowledge into public good.</p>
+          <a class="text-link" href="https://commission.europa.eu/about/departments-and-executive-agencies/research-and-innovation_en" target="_blank" rel="noopener">Official DG RTD page <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="about-rtd__facts">
+          <div><dt>Horizon Europe 2021–27</dt><dd>€95.5<span>bn</span></dd></div>
+          <div><dt>EU Missions to 2030</dt><dd>5<span>targets</span></dd></div>
+          <div><dt>Work programme 2026–27</dt><dd>€14<span>bn+</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
     <!-- ROLLING GALLERY -->
-    <section class="portfolio" id="portfolio">
       <div class="shell portfolio__head">
         <div>
           <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Portfolio in motion</p>
@@ -301,21 +334,6 @@
         <span class="rule" aria-hidden="true"></span>
         <p>Imagery is illustrative. Projects shown represent the portfolio's thematic breadth.</p>
         <button class="rail-toggle" data-rail-toggle aria-pressed="false">Pause motion</button>
-      </div>
-    </section>
-
-    <!-- PEOPLE (hidden until the demo populates it) -->
-    <section class="people-strip" id="people" aria-labelledby="people-title" hidden>
-      <div class="shell">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Faces behind the work</p>
-            <h2 class="section-title" id="people-title">The people<br /><em>behind the portfolio.</em></h2>
-          </div>
-          <p class="people-strip__note">Names and short biographies researched from public sources.
-            Inclusion here is illustrative and does not imply endorsement.</p>
-        </div>
-        <div class="people-grid" id="people-grid"><!-- populated during the demo --></div>
       </div>
     </section>
 
